@@ -1,6 +1,6 @@
 # Blackjack Monte Carlo Control
  
-On-policy Monte Carlo control for blackjack, written from scratch in Python. No Gymnasium; the environment is a small class in the same file. Built while working through Sutton & Barto chapter 5 (Monte Carlo methods).
+On-policy Monte Carlo control for blackjack, written from scratch in Python. Built while working through Sutton & Barto chapter 5 (Monte Carlo methods).
  
 ## What it does
  
@@ -54,13 +54,6 @@ The 1/C step size makes Q the exact sample mean of returns. Replace it with a co
 The learned policy matches the general shape of Sutton & Barto Figure 5.2 but differs in a few close states (for example 16 vs dealer 10, and 18 vs 9 or 10 with a usable ace). Two reasons:
  
 - Epsilon-greedy converges to the best epsilon-soft policy, not the true optimum.
-- Usable-ace states are rare, so their estimates are noisier.
- 
-## Possible next steps
- 
-- Exploring starts (Monte Carlo ES), which the book uses for Figure 5.2
-- Decaying epsilon
-- Off-policy MC control with importance sampling
-- Plot Q values instead of the policy (2x2 grid: hit/stick by usable ace)
+- Usable-ace states are rare, so their estimates are noisier
 
  
